@@ -73,6 +73,12 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          # The default package set includes the obsolete `tools` package,
+          # which has been removed from the SDK and makes setup fail with
+          # "Failed to find package 'tools'". Install only platform-tools;
+          # the next step installs the platform/build-tools/NDK/CMake we need.
+          packages: platform-tools
 
       - name: Install NDK + CMake (pinned to the RN template versions)
         run: |
