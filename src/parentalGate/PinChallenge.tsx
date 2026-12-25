@@ -107,7 +107,7 @@ export function PinChallenge({
       <View style={styles.wrap}>
         <Text style={styles.title}>Forgot your PIN?</Text>
         <Text style={styles.recoveryBody}>
-          No problem. Press and hold the button below until it fills, and Kid
+          No problem. Press and hold the button below until it fills, and Baby
           Mode will exit.
         </Text>
         <Pressable
