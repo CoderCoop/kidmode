@@ -1,4 +1,4 @@
-# Kid Mode 🍼
+# Baby Mode 🍼
 
 A secure, interactive full-screen **sandbox for children ages 0–5**, built with
 **React Native + TypeScript**. It locks the device into a single app (Android
@@ -6,7 +6,7 @@ screen pinning / iOS Guided Access), hides the OS, and exposes only a resilient,
 multi-touch play canvas with pluggable activities. A parent-only gate — a
 two-finger press-and-hold followed by a randomized PIN pad — is the sole way out.
 
-**🌐 Website & live demo: https://codercoop.github.io/kidmode/**
+**🌐 Website & live demo: https://codercoop.github.io/babymode/**
 
 > **Status:** build-ready. Complete JS/TS app + full native projects
 > (`android/`, `ios/`) with the Kiosk native code packaged as a local,
@@ -17,16 +17,16 @@ two-finger press-and-hold followed by a randomized PIN pad — is the sole way o
 
 ## Website & live demo
 
-**▶ [Try it in your browser →](https://codercoop.github.io/kidmode/)**
+**▶ [Try it in your browser →](https://codercoop.github.io/babymode/)**
 
-The [Kid Mode website](https://codercoop.github.io/kidmode/) runs the real play
+The [Baby Mode website](https://codercoop.github.io/babymode/) runs the real play
 activities inside a simulated phone, walks through how you start, use, and exit
 the app, and explains the technical approach. No install needed.
 
 ## Why it exists
 
 Kids love phones — but hand one over and a stray tap can send an email, delete an
-app, or buy something. Kid Mode turns the phone into a delightful light-and-sound
+app, or buy something. Baby Mode turns the phone into a delightful light-and-sound
 toy where **nothing they do can change or break anything**, so you can happily say
 yes. Playtime ends only when a grown-up deliberately chooses to leave.
 
@@ -79,9 +79,9 @@ artifacts on every push/PR:
 
 | Artifact | Job | What it is |
 |---|---|---|
-| `kidmode-android-apk` | ubuntu | **release APK** (debug-signed by default; release-signed when secrets are set) |
-| `kidmode-ios-simulator-app` | macOS | unsigned **Simulator `.app`** (default) |
-| `kidmode-ios-ipa` | macOS | signed device **`.ipa`** (only when iOS signing secrets are set) |
+| `babymode-android-apk` | ubuntu | **release APK** (debug-signed by default; release-signed when secrets are set) |
+| `babymode-ios-simulator-app` | macOS | unsigned **Simulator `.app`** (default) |
+| `babymode-ios-ipa` | macOS | signed device **`.ipa`** (only when iOS signing secrets are set) |
 
 Add signing secrets to emit fully signed builds — see
 [`docs/RELEASE_SIGNING.md`](docs/RELEASE_SIGNING.md). The pipeline lives at
@@ -90,7 +90,7 @@ automatically on every push and pull request.
 
 **Cutting a release.** Push a semver tag (`git tag v1.2.3 && git push origin
 v1.2.3`) to build a version-stamped APK and publish it as a
-[GitHub Release](https://github.com/CoderCoop/kidmode/releases) — a direct,
+[GitHub Release](https://github.com/CoderCoop/babymode/releases) — a direct,
 login-free `.apk` download. See [`docs/RELEASING.md`](docs/RELEASING.md).
 
 Build locally: `cd android && ./gradlew assembleRelease`. See

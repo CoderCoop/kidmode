@@ -77,20 +77,20 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.kidmode"
+    namespace "com.babymode"
     defaultConfig {
-        applicationId "com.kidmode"
+        applicationId "com.babymode"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // Version is driven by the release tag (semver). CI passes
-        // -PKIDMODE_VERSION_NAME=X.Y.Z and a derived integer
-        // -PKIDMODE_VERSION_CODE on tagged release builds; local/dev builds
+        // -PBABYMODE_VERSION_NAME=X.Y.Z and a derived integer
+        // -PBABYMODE_VERSION_CODE on tagged release builds; local/dev builds
         // fall back to the placeholder below. See docs/RELEASING.md.
-        versionCode(project.hasProperty('KIDMODE_VERSION_CODE')
-            ? project.property('KIDMODE_VERSION_CODE').toInteger()
+        versionCode(project.hasProperty('BABYMODE_VERSION_CODE')
+            ? project.property('BABYMODE_VERSION_CODE').toInteger()
             : 1)
-        versionName(project.hasProperty('KIDMODE_VERSION_NAME')
-            ? project.property('KIDMODE_VERSION_NAME')
+        versionName(project.hasProperty('BABYMODE_VERSION_NAME')
+            ? project.property('BABYMODE_VERSION_NAME')
             : "0.0.0")
     }
     signingConfigs {
@@ -105,11 +105,11 @@ android {
         // docs/RELEASE_SIGNING.md). Without them the build falls back to debug
         // signing so `assembleRelease` still succeeds locally and in forks.
         release {
-            if (project.hasProperty('KIDMODE_UPLOAD_STORE_FILE')) {
-                storeFile file(project.property('KIDMODE_UPLOAD_STORE_FILE'))
-                storePassword project.property('KIDMODE_UPLOAD_STORE_PASSWORD')
-                keyAlias project.property('KIDMODE_UPLOAD_KEY_ALIAS')
-                keyPassword project.property('KIDMODE_UPLOAD_KEY_PASSWORD')
+            if (project.hasProperty('BABYMODE_UPLOAD_STORE_FILE')) {
+                storeFile file(project.property('BABYMODE_UPLOAD_STORE_FILE'))
+                storePassword project.property('BABYMODE_UPLOAD_STORE_PASSWORD')
+                keyAlias project.property('BABYMODE_UPLOAD_KEY_ALIAS')
+                keyPassword project.property('BABYMODE_UPLOAD_KEY_PASSWORD')
             }
         }
     }
@@ -119,7 +119,7 @@ android {
         }
         release {
             // Use the real release keystore when configured, otherwise debug.
-            signingConfig project.hasProperty('KIDMODE_UPLOAD_STORE_FILE')
+            signingConfig project.hasProperty('BABYMODE_UPLOAD_STORE_FILE')
                 ? signingConfigs.release
                 : signingConfigs.debug
             minifyEnabled enableProguardInReleaseBuilds

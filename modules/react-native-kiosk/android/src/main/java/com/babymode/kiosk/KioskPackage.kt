@@ -1,4 +1,4 @@
-package com.kidmode.kiosk
+package com.babymode.kiosk
 
 import com.facebook.react.ReactPackage
 import com.facebook.react.bridge.NativeModule

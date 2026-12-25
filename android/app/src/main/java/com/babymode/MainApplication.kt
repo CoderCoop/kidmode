@@ -1,4 +1,4 @@
-package com.kidmode
+package com.babymode
 
 import android.app.Application
 import com.facebook.react.PackageList
